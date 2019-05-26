@@ -3,7 +3,7 @@
 This algorithm identifies the lines of cuneiform script in a cuneiform tablet.
 
 #### Table of Contents  
-[HED](#hed)  
+[HED](#hED)  
 [Pipeline](#pipeline)  
 [Operations](#operations)  
 

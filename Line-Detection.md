@@ -25,7 +25,7 @@ This network accepts an rgb image (480_w x 320_h) as input an outputs an edge ma
 
 # Pipeline
 
-<img src="https://i.imgur.com/eFYVYHu.png" />
+<img src="https://i.imgur.com/eFYVYHu.png" alt="Pipeline" width="1816.15" />
 
 <img src="https://i.imgur.com/9Gds4A3.jpg" alt="Input image" width="142.857" height="286.785"/>
 <img src="https://i.imgur.com/nK75d27.png" alt="HED image" width="160" height="240"/>

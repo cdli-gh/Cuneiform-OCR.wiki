@@ -25,8 +25,7 @@ This network accepts an rgb image (480_w x 320_h) as input an outputs an edge ma
 
 # Pipeline
 
-cuneiform RGB image -> obverse/reverse segmentation -> HED -> Binarization -> Skeletonization -> Probabilistic Houghlines -> find centroids of line clusters -> draw lines 
-
+<img src="https://i.imgur.com/eFYVYHu.png" />
 
 <img src="https://i.imgur.com/9Gds4A3.jpg" alt="Input image" width="142.857" height="286.785"/>
 <img src="https://i.imgur.com/nK75d27.png" alt="HED image" width="160" height="240"/>
@@ -49,5 +48,5 @@ cuneiform RGB image -> obverse/reverse segmentation -> HED -> Binarization -> Sk
 
 **4. Clustering line groups & finding centroids**
 
-   We find the line clusters from the output of houghline transform and then find the centroids of the clusters. Using the centroids we draw the final straight lines indicating the 
+   We find the line clusters from the output of houghline transform and then find the centroids of the clusters. Using the centroids we draw the final straight lines indicating the lines on the cuneiform tablet.
 

@@ -32,7 +32,7 @@ This network accepts an rgb image (480_w x 320_h) as input an outputs an edge ma
 <img src="https://i.imgur.com/oTO3fjl.png" alt="Binarized image" width="160" height="240"/>
 <img src="https://i.imgur.com/0EWzBZH.png" alt="Skeletonized image" width="160" height="240"/>
 <img src="https://i.imgur.com/akePm7E.png" alt="Probabilistic Houghline image" width="160" height="240"/>
-<img src="https://i.imgur.com/LBmxPmc.png" alt="Output image" width="160" height="240"/>
+<img src="https://i.imgur.com/8ITicJk.png" alt="Output image" width="160" height="240"/>
 
 # Operations
 

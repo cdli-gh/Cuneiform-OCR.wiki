@@ -58,7 +58,17 @@ The 3d models can be downloaded [here](https://drive.google.com/file/d/1uI47DlPy
 
 <img src="https://i.imgur.com/SGPrwTH.png" alt="Pipeline" width="658" height="303" />
 
-* Do: `Object Data -> UV Maps -> create new map(UVMap.001)`. In compositing view open the UV editor (corresponds to UVMap.001) on area1, edit mode(for tablet model) on area 2. In UV editor [load the sign template image](https://i.imgur.com/uhvDJSO.png). In edit mode do: `Numpad 7 (top view) -> A (select all) -> U -> reset` [help](https://i.imgur.com/bImRTYc.png). Then `hit B -> crop top view of model -> U -> project from view (Bounds)`[help](https://i.imgur.com/DWmSTwS.png). Your obverse view is done now, similarly you can flip the tablet for reverse view and do the same. 
+* Do: `Object Data -> UV Maps -> create new map(UVMap.001)`. 
+
+  In compositing view open the UV editor (corresponds to UVMap.001) on area1, edit mode(for tablet model) on area 2. 
+
+  In UV editor [load the sign template image](https://i.imgur.com/uhvDJSO.png). 
+
+  In edit mode do: `Numpad 7 (top view) -> A (select all) -> U -> reset` [help](https://i.imgur.com/bImRTYc.png). 
+
+  Then `hit B -> crop top view of model -> U -> project from view (Bounds)`[help](https://i.imgur.com/DWmSTwS.png). 
+
+  Your obverse view is done now, similarly you can flip the tablet for reverse view and do the same. 
 
 Your realistic cuneiform clay tablet should be done now. 
 

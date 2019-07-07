@@ -1,2 +1,2 @@
-* [Line-detection using Image Processing techniques](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Line-detection-for-Cuneiform-tablet-images-using-image-processing-techniques)
-* [Synthetic Image data generation](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)
+* [Line-detection using image processing techniques](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Line-detection-for-Cuneiform-tablet-images-using-image-processing-techniques)
+* [Synthetic Cuneiform tablet image data generation](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)

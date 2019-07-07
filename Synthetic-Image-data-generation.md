@@ -74,3 +74,6 @@ Your realistic cuneiform clay tablet should be done now.
 
 # Sign-template
 
+The individual signs were manually cropped from the lineart svg files from CDLI's [collection](https://cdli.ucla.edu/?q=downloads). 78 signs were cropped for now and augmented using [Augmentor](https://github.com/mdbloice/Augmentor), and can be downloaded [here](https://drive.google.com/open?id=1g4JeaJrmQ8K_fh_TOYeAyd6s6grqH2Dr). The template dimensions were obtained from the 3d models, and a corresponding min, max limit for number of lines were set. The signs and lines are randomly placed, with some tablets(1/30) having no lines. 
+* sign_gradient_generation.py converts signs to gradient format and augments them.
+* sign_placement.py generates templates for the required template dimension.

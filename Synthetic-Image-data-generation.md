@@ -9,7 +9,7 @@
 
 # Pipeline
 
-<img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" width="1072.5" height="737.5" />
+<img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" height="471" width="715"/>
 
 
 # 3d-Model
@@ -46,18 +46,21 @@ The 3d models can be downloaded [here](https://drive.google.com/file/d/1uI47DlPy
 
 * Switch to compositing view from the top toolbar.
 * Select tablet model, then do: `Material -> Add new material -> Use nodes -> Surface -> Principled BSDF`.
-* Switch to edit mode, `click A(to select all vertices,edges) -> click U -> smart UV project`. This will unwrap the model and project all the faces to a 2d plane which will be used for texture mapping. 
+* Switch to edit mode, `click A(to select all vertices,edges) -> click U -> smart UV project`. This will unwrap the model and project all the faces to a 2d plane which will be used for texture mapping. Default map id is UVMap.
 * Change current editor type for area to Node editor. You will [see](https://i.imgur.com/53kLgNY.png) a Principled BSDF shader connected to MaterialOutput. 
-* Using the following [node map](https://i.imgur.com/SGPrwTH.png) diagram build it. 
+* Using the following [node map](https://i.imgur.com/SGPrwTH.png) diagram build it.
+  * All the nodes can be added through the `Add -> Search` option in the Node editor view.
   * Red node corresponds to the color of the tablet material.
   * Pink node corresponds to specular map data. Make sure it takes the non-color data. Also invert the color ramp (<-> symbol) so that black = more reflection, white = less reflection.
   * Orange node is the non-color data for the texture height map. 
-  * Green node is the b/w sign template input, we use this as a height map to imprint on the model. This node takes a attribute input, ie; placement of it's uv map across the sign template. We give it UVMap.001.
+  * Green node is the b/w sign template input, we use this as a height map to imprint on the model.**Make sure the sign template dimension ratio are same as the tablet model (as obtained earlier using a plane)**. We need to give this node a separate UVMap inorder to imprint the template properly (this will be needed to make sure sign template & rendered image annotation/bounding box ratios will be the same). Put UVMap.001 for the attribute input. 
+  * Purple node is the MixRGB node, put add option.   
 
 <img src="https://i.imgur.com/SGPrwTH.png" alt="Pipeline" width="658" height="303" />
 
+* Do: `Object Data -> UV Maps -> create new map(UVMap.001)`. In compositing view open the UV editor (corresponds to UVMap.001) on area1, edit mode(for tablet model) on area 2. In UV editor [load the sign template image](https://i.imgur.com/uhvDJSO.png). In edit mode do: `Numpad 7 (top view) -> A (select all) -> [U -> reset](https://i.imgur.com/bImRTYc.png)`. Then `hit B -> crop top view of model -> U -> [project from view (Bounds)](https://i.imgur.com/DWmSTwS.png)`. 
 
- 
+Your realistic cuneiform clay tablet should be done now. 
 
 # Operations
 

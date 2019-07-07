@@ -9,7 +9,7 @@
 
 # Pipeline
 
-<img src="https://i.imgur.com/eFYVYHu.png" alt="Pipeline" width="1816.15" />
+<img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" width="1816.15" />
 
 
 # 3d-Model

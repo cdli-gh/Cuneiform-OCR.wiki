@@ -1,1 +1,1 @@
-[Link Text](full-URL-of-wiki-page)
+[Line-detection using Image Processing techniques](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Line-detection-for-Cuneiform-tablet-images-using-image-processing-techniques)

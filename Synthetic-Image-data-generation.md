@@ -9,7 +9,7 @@
 
 # Pipeline
 
-<img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" width="1816.15" />
+<img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" width="1072.5" height="737.5" />
 
 
 # 3d-Model
@@ -44,10 +44,17 @@ The 3d models can be downloaded [here](https://drive.google.com/file/d/1uI47DlPy
 
 ### Applying the model material and shaping the node structure for realism
 
-*
+* Switch to compositing view from the top toolbar.
+* Select tablet model, then do: `Material -> Add new material -> Use nodes -> Surface -> Principled BSDF`.
+* Switch to edit mode, `click A(to select all vertices,edges) -> click U -> smart UV project`. This will unwrap the model and project all the faces to a 2d plane which will be used for texture mapping. 
+* Change current editor type for area to Node editor. You will [see](https://i.imgur.com/53kLgNY.png) a Principled BSDF shader connected to MaterialOutput. 
+* Using the following [node map](https://i.imgur.com/SGPrwTH.png) diagram build it. 
+  * Red node corresponds to the color of the tablet material.
+  * Pink node corresponds to specular map data. Make sure it takes the non-color data. Also invert the color ramp (<-> symbol) so that black = more reflection, white = less reflection.
+  * Orange node is the non-color data for the texture height map. 
+  * Green node is the b/w sign template input, we use this as a height map to imprint on the model. This node takes a attribute input, ie; placement of it's uv map across the sign template. We give it UVMap.001.
 
-
-
+<img src="https://i.imgur.com/SGPrwTH.png" alt="Pipeline" width="658" height="303" />
 
 
  

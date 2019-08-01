@@ -11,7 +11,7 @@ The goal of the project involves developing a system:
 
 Currently there is no annotated cuneiform 2d images ie; no bounding box coordinates for the characters with their class names. This can be done using various tools like [BBox label](https://github.com/puzzledqs/BBox-Label-Tool), [Yolo Mark](https://github.com/AlexeyAB/Yolo_mark), but the process is time consuming. 
 
-Therefore to solve this issue, synthetic cuneiform image with annotation generation is done. Here we try to make the synthetic images look as real as possible with respect to character-shape/orientation, lighting, reflection, tablet texture and color. The location of the characters are saved in an annotation file. With this we can start training for object detection and classification. 
+Therefore to solve this issue, we generate synthetic cuneiform image with annotation. Here we try to make the synthetic images look as real as possible with respect to character-shape/orientation, lighting, reflection, tablet texture and color. The location of the characters are saved in an annotation file. With this we can start training for object detection and classification. 
 
 # Methods
 

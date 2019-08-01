@@ -1,2 +1,20 @@
+# Abstract
+
+The current display system used at CDLI requires that a user reads a text to absorb visual and text information simultaneously, and to interpret the mapping between them, since image and transliteration are shown side by side (example: https://cdli.ucla.edu/P315663). Experts in cuneiform studies are usually able to discern this mapping only for their areas of expertise; non-experts and informal learners, on the other hand, have no direct means of affiliating image and annotation content.
+
+The goal of the project involves developing a system:
+1. that ingests cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. 
+
+2. detect and recognise cuneiform characters to generate transliterations directly from the image.
+
+<img src="https://i.imgur.com/UkovVkE.png" width="480" height="360">
+
+Currently there is no annotated cuneiform 2d images ie; no bounding box coordinates for the characters with their class names. This can be done using various tools like [BBox label](https://github.com/puzzledqs/BBox-Label-Tool), [Yolo Mark](https://github.com/AlexeyAB/Yolo_mark), but the process is time consuming. 
+
+Therefore to solve this issue, synthetic cuneiform image with annotation generation is done. Here we try to make the synthetic images look as real as possible with respect to character-shape/orientation, lighting, reflection, tablet texture and color. The location of the characters are saved in an annotation file. With this we can start training for object detection and classification. 
+
+# Methods
+
 * [Line-detection using image processing techniques](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Line-detection-for-Cuneiform-tablet-images-using-image-processing-techniques)
 * [Synthetic Cuneiform tablet image data generation](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)
+* [Cuneiform character detection](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)

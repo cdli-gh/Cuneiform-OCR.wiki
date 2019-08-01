@@ -1,5 +1,3 @@
-# Synthetic Image data generation 
-
 #### Table of Contents   
 * [Pipeline](#pipeline) 
 

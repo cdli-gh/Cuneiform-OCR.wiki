@@ -9,6 +9,7 @@
 
 <img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" height="471" width="715"/>
 
+We feed the blender model with a grayscale image with signs and texture image. The model creates imprints of character signs using the sign template. From the texture map, it applies the color, roughness and reflection on the model. The factor value range for the latter were manually found, so as to imitate the surface a clay tablet. 
 
 # 3d-Model
 
@@ -72,9 +73,14 @@ Your realistic cuneiform clay tablet should be done now.
 
 # Sign-template
 
+This is the grayscale image that contains the characters and lines with a gradient effect. The gradient effect is necessary to create a wedge crease (an imitation of a stylus imprint) on the 3d-model.
+
 The individual signs were manually cropped from the lineart svg files from CDLI's [collection](https://cdli.ucla.edu/?q=downloads). 78 signs were cropped for now and augmented using [Augmentor](https://github.com/mdbloice/Augmentor), and can be downloaded [here](https://drive.google.com/open?id=1g4JeaJrmQ8K_fh_TOYeAyd6s6grqH2Dr). The template dimensions were obtained from the 3d models, and a corresponding min, max limit for the number of lines were set. The signs and lines are randomly placed, with some tablets(1/30) having no lines. 
 * sign_gradient_generation.py converts signs to gradient format and augments them.
 * sign_placement.py generates templates for the required template dimension.
 
+An annotation file is created with the character class name and their respective coordinates in the image.
+
 # Rendering
 
+The respective inputs are placed (b/w sign templates, texture image) and using blender's inbuilt python console, blender_render.py is run. It takes around 20-35 seconds to render an image depending on the input template dimension. 

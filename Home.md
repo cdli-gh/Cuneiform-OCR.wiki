@@ -17,4 +17,4 @@ Therefore to solve this issue, we generate synthetic cuneiform image with annota
 
 * [Line-detection using image processing techniques](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Line-detection-for-Cuneiform-tablet-images-using-image-processing-techniques)
 * [Synthetic Cuneiform tablet image data generation](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)
-* [Cuneiform character detection](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation)
+* [Cuneiform character detection](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Character-Detection)

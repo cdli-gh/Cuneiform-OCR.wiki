@@ -8,9 +8,14 @@ More can be read here: [Mask RCNN 1](https://engineering.matterport.com/splash-o
 
 The maskrcnn model takes in a json file with the respective mask coordinates of the signs and their class names. This file contains the coordinate information for all images. Since we created the synthetic dataset with a grayscale sign template to imprint on the 3d model, we already have the masks. We calculate the mask coordinates using opencv contours. 
 
-Initially we trained the model for 20 classes. Only these 20 classes information was written into the json file. 
+Initially we trained the model for 20 classes. 
 
-We used to 978 synthetic images for training, 500 for validation. The model trained for 372 iterations (100 steps for each iteration) in around 30 hours. GPU: 4x GTX 1080
+We used 978 synthetic images for training, 500 for validation. The model trained for 372 iterations (100 steps for each iteration) in around 30 hours reporting an mAP of 57.1% for 498 synthetic test samples. 
+
+GPU used: 4x GTX 1080
+Cuda: 9.2
+Tensorflow: 1.10
+Cudnn: 7.1
 
 # Results
 

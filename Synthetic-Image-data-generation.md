@@ -5,6 +5,8 @@
 
 * [Sign-template](#sign-template)  
 
+* [Rendering](#rendering)
+
 # Pipeline
 
 <img src="https://i.imgur.com/X5PaYoU.jpg" alt="Pipeline" height="471" width="715"/>

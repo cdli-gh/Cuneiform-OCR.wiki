@@ -10,7 +10,7 @@ The maskrcnn model takes in a json file with the respective mask coordinates of 
 
 Initially we trained the model for 20 classes. 
 
-We used 978 synthetic images for training, 500 for validation. The model trained for 372 iterations (100 steps for each iteration) in around 30 hours reporting an mAP of 57.1% for 498 synthetic test samples. 
+We used 978 synthetic images for training, 500 validation. The model trained for 372 iterations (100 steps for each iteration) in around 30 hours reporting an mAP of 57.1% for 498 synthetic test samples. 
 
 GPU used: 4x GTX 1080
 Cuda: 9.2

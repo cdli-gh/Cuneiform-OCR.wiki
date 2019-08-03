@@ -16,7 +16,7 @@ Two methods were implemented:
 
 1. traditional image processing techniques: Non learning based methods are use to find line indentation on the image and then extract the part of the tablet between two lines. This extracted part is then paired up with the corresponding line in the transliteration text.
 
-2. machine learning method: Here we feed a model with annotated cuneiform images from which it learns to detect and classify the cuneiform characters and line indentation. 
+2. machine learning method: Here we feed a model with annotated cuneiform images from which it learns to detect and classify the cuneiform characters and finds line indentations. 
 
 Currently there is no annotated cuneiform 2d images ie; no bounding box coordinates for the characters with their class names. This can be done using various tools like [BBox label](https://github.com/puzzledqs/BBox-Label-Tool), [Yolo Mark](https://github.com/AlexeyAB/Yolo_mark), but the process is time consuming. 
 
@@ -31,4 +31,4 @@ Therefore to solve this issue, we generate synthetic cuneiform image with annota
 ### Learning based method
 
 * [Synthetic Cuneiform tablet image data generation](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Synthetic-Image-data-generation): explanation on how we create the synthetic cuneiform image.
-* [Cuneiform character detection](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Character-Detection): overview of detection using maskrcnn.
+* [Cuneiform character and line detection](https://github.com/cdli-gh/Cuneiform-OCR/wiki/Character-Detection): overview of detection using maskrcnn.

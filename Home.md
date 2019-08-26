@@ -12,7 +12,7 @@ Firstly ad-hoc/traditional image processing techniques were used for line and si
 
 I then looked at object detection models that would help with character detection. Most of the high performance state of the art object detection models are supervised which required labelled datasets. Currently CDLI does not have annotated 2d images (class names with coordinates) ie; no bounding box coordinates for the characters with their class names. This can be done manually using various tools like [BBox label](https://github.com/puzzledqs/BBox-Label-Tool), [Yolo Mark](https://github.com/AlexeyAB/Yolo_mark), but the process is very time consuming. 
 
-Therefore to solve this issue, we generate synthetic cuneiform image with annotation. Here we try to make the synthetic images look as real as possible with respect to character-shape/orientation, lighting, reflection, tablet texture and color. The location of the characters are saved in an annotation file. With this we can start training for object detection and classification. 
+Therefore to solve this issue, we generate synthetic cuneiform image with annotation automatically. Here we try to make the synthetic images look as real as possible with respect to character-shape/orientation, lighting, reflection, tablet texture and color. The location of the characters are saved in an annotation file. With this we can start training for object detection and classification. 
 
 The goal of the project involves developing a system:
 1. that takes as input: cuneiform text and image to generate segments equivalent to the number of lines of transliteration. Appropriate segment indexing should enable us to further map the text and segments. 

@@ -37,7 +37,7 @@ This network accepts an rgb image (480_w x 320_h) as input an outputs an edge ma
 # Operations
 
 **1. Binarize**
-
+  Using a specific threshold, binarize the image into black and white.
 **2. Skeletonize**
 
    Skeletonization is a process for reducing the foreground regions in a binary image to a skeletal remnant that largely preserves the extent and connectivity of the original region while throwing away most of the original foreground pixels.
